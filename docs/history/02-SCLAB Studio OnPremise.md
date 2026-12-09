@@ -4,6 +4,11 @@ tags:
   - History
 ---
 
+## Release v2.0.5, 2026-12-09
+
+### Bug Fixes
+* Fixed the AI agent SQL history list not showing up (a "name Required" error appeared instead)
+
 ## Release v2.0.4, 2026-11-26
 
 ### Improvements
