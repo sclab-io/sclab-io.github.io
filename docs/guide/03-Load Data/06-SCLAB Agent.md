@@ -7,8 +7,29 @@ tags:
   - Agent
 ---
 
-![SCLAB Agent](./agentmain.png)
-![SCLAB Agent](./addsql.png)
+The **SCLAB Agent** is a small program that you install next to your own database. It lets SCLAB read your data safely, without opening your database to the internet.
+
+:::tip Glossary
+- **Agent**: a helper program running inside your network.
+- **SQL**: the language used to ask a database for data.
+- **Server Host / Key**: the address of the agent and the secret key that proves SCLAB may talk to it.
+:::
+
+## Register an agent step by step
+
+1. Install the agent (see **Agent installation** below) and note its host address and key.
+2. In the top menu of the editor click **Data Agent**. The **Agent List** opens.
+
+![Agent List](./agent-01-list.png)
+
+3. Click **+ Add**. The **Add Agent** window opens.
+
+![Add Agent](./agent-02-add.png)
+
+4. Enter the **Agent Name**, the **Server Host** and the **Key**, then click **Save**.
+5. To use the agent, open the **Data editor**, add an **Agent** data item (see [Data editor](./00-Data%20editor%20overview.md)), choose the agent and write the SQL query. The result is used like any other data.
+
+The page also has a **Developer Documentation** link with the technical details.
 
 ## Features
 
