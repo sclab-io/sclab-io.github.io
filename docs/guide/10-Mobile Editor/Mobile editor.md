@@ -79,7 +79,11 @@ Some captions of this window (**Title**, **Content Title**, **Location Title**, 
 1. Click **Publish**.
 2. Scan the QR code with the phone, or open your site address on the phone.
 3. Tap **Post**, fill in the title, content, location (**Share Location**) and pictures, and tap **Submit**.
-4. In the web admin screen the post appears in real time with its picture, title and content. If **Admin Check** is **ON**, a new notification appears; the administrator can send a reply to the writer, the status changes to completed, and the writer reads the reply on the phone.
+4. In the web admin screen (top menu **Report List**) the post appears in real time with its picture, title and content.
+
+![Post List](./mob-07-report-list.png)
+
+The **Post List** shows the **Name** of the writer, the **Date**, the **Title** and the **Status** (a new post is **Receipt**). Use **Clear**, **1h**, **24h**, **7day**, **15day** or **Custom** to filter by time. The rest of this step continues below. If **Admin Check** is **ON**, a new notification appears; the administrator can send a reply to the writer, the status changes to completed, and the writer reads the reply on the phone.
 5. In the post list, the eye icon hides the post on the map and the pin icon saves its location.
 
 Typical uses: reporting broken facilities, citizens' reports about the city environment, or any post written by mobile users.

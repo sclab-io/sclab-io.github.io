@@ -63,7 +63,19 @@ On every question card:
 
 ## Check the answers
 
-When the first answer arrives, a new green **hexagon** is added to the **Data editor**. Click the hexagon: the left rectangle opens the detailed data, you can choose the encoding in the middle and download the data with the button on the right. The same data can be used in an AI Agent with **Import Data** (type **Survey Data**), or to start an agent with the **Form Trigger** block ([Blocks](../12-AI%20Agent/03-Blocks.md)).
+When a form is created, a green **hexagon** with the form's title appears in the **Data editor**.
+
+![Form hexagon in the Data editor](./form-07-hexagon.png)
+
+Click the hexagon. A small bar opens: the **table icon** at the left shows the answers, the **list** in the middle chooses the encoding (for example **UTF-8**) and the **download icon** at the right downloads the data.
+
+![Hexagon menu](./form-08-hexagon-menu.png)
+
+Click the table icon to see every answer: each row is one submission with its **Timestamp** and one column per question.
+
+![Submitted answers](./form-09-data.png)
+
+(The names and answers above are made-up test data.) The same data can be used in an AI Agent with **Import Data** (type **Survey Data**), or to start an agent with the **Form Trigger** block ([Blocks](../12-AI%20Agent/03-Blocks.md)).
 
 ## Mobile Form
 
