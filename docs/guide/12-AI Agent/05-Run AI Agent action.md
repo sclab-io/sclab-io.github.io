@@ -52,4 +52,27 @@ The list groups the tokens as **Chart/table click**, **Threshold** and **Common*
 
 ## Use it from a threshold
 
-The same **Add Action** is available in the **Threshold setting** of charts, tables and in the lamp of a layout, so an agent can send an SMS or an email when a value becomes dangerous. See [Create a bar chart](../04-Creating%20visualizations/02-Create%20a%20bar%20chart.md) and [Lamp setting](../08-Layout/02-Lamp%20setting.md).
+The same **Add Action** is available in the **Threshold setting** of charts, tables and in the lamp of a layout, so an agent can send an SMS or an email when a value becomes dangerous. See [Threshold setting](../04-Creating%20visualizations/08-Threshold%20setting.md), [Create a bar chart](../04-Creating%20visualizations/02-Create%20a%20bar%20chart.md) and [Lamp setting](../08-Layout/02-Lamp%20setting.md).
+
+### Use the threshold values inside the agent
+
+A threshold passes its values to the agent through the variables you exposed in the **Action Trigger** block. For each variable, type fixed text or a token (see the table above). With a threshold these tokens are filled:
+
+| Token | Value |
+|---|---|
+| `{{value}}` | The value that matched the threshold. |
+| `{{label}}` | The **Threshold Name** of the card. |
+| `{{min}}`, `{{max}}` | The minimum and maximum of the condition (`{{max}}` is empty when there is no upper limit). |
+| `{{color}}` | The color of the threshold. |
+| `{{fieldPath}}` | The checked field (column). |
+| `{{topic}}` | The IoT or Kafka topic (empty for other data). |
+| `{{time}}` | The time of the check, as an ISO 8601 UTC time such as `2026-12-12T01:50:00.000Z`. |
+| `{{thresholdId}}` | The id of the threshold. |
+
+Example:
+
+1. In the agent, add the variables `level`, `reading` and `when`, and expose them in the **Action Trigger** block.
+2. In the threshold action, type `level` = `{{label}}`, `reading` = `{{value}}` and `when` = `{{time}}`.
+3. In a block of the agent (for example an [SMS block](./04-SMS%20block.md) or an LLM prompt), write `{{level}}: {{reading}} at {{when}}`.
+
+The agent receives the text after the tokens are replaced, so inside the agent you only use your own variable names. A token that has no value is sent as an empty text. Changes to a threshold action reach the server check only after **Publish** (see [Threshold setting](../04-Creating%20visualizations/08-Threshold%20setting.md#server-check)).

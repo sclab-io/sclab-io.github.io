@@ -55,11 +55,12 @@ Tick **Threshold setting** to color or alarm values that cross a limit.
 
 ![Threshold setting](./viz-05-threshold.png)
 
-1. Tick **Use Threshold**. Optionally tick **Show thresholds on site**.
+1. Tick **Threshold setting**. Optionally tick **Show thresholds on site**.
 2. **Data verification method**: check **Last data only** or **All data**.
-3. For each rule choose the **Columns data** it checks, a **Threshold Name**, the **Value (min/max)** with comparison signs (`<`, `≤`, `>`, `≥`) and a **color**. Click **+ add** for more rules.
+3. For each rule (one card) choose the **Columns data** it checks, a **Threshold Name**, the **Condition** (min and max with `<`, `≤`) and a **color**. Click **+ Add threshold** for more rules.
+4. Optionally set the alarm repeat (**Interval**) and the **Server check interval**.
 
-See also [Lamp setting](../08-Layout/02-Lamp%20setting.md).
+Every item, the server check and the "server check has stopped" notice are explained in [Threshold setting](./08-Threshold%20setting.md). See also [Lamp setting](../08-Layout/02-Lamp%20setting.md).
 
 ## Add Action
 

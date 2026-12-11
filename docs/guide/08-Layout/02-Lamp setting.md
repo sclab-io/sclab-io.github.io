@@ -20,6 +20,6 @@ The lamp color follows the color of the threshold that matches the current value
 
 ## Run an action when the threshold is crossed
 
-A threshold can also start an **action**, for example sending an SMS or an email with an AI Agent. In **Threshold setting** click **Add Action** and choose the action. See [Run an agent from a page](../12-AI%20Agent/05-Run%20AI%20Agent%20action.md).
+A threshold can also start an **action**, for example sending an SMS or an email with an AI Agent. In **Threshold setting** click **Add Action** and choose the action. See [Run an agent from a page](../12-AI%20Agent/05-Run%20AI%20Agent%20action.md). The threshold items, the alarm repeat and the server check (alarms even when no page is open) are explained in [Threshold setting](../04-Creating%20visualizations/08-Threshold%20setting.md).
 
 ![Add action in a threshold](./lay-02-lamp-action.png)

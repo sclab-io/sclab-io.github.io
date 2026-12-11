@@ -20,7 +20,7 @@ In the top menu click the **AI Agent** icon (a chip with "AI"). The left side li
 
 | Menu | What it is for | Page |
 |---|---|---|
-| **Agents** | Create, open and manage agents (beta). | this page, [Agent editor](./02-Agent%20editor.md) |
+| **Agents** | Create, open and manage agents. | this page, [Agent editor](./02-Agent%20editor.md) |
 | **Logs** | The run history of every agent. | below |
 | **MCP**, **Vector DB**, **Tool Bank**, **SCLAB Vision** | Connections an agent can use. | [MCP, Vector DB, Tool Bank and Vision](./06-MCP%20Vector%20DB%20Tool%20Bank.md) |
 
@@ -47,6 +47,19 @@ The first screen, **AI Agent list**, groups agents by user: **User name**, **Ema
 **Logs** shows every run: **State**, **Agent**, **Created At**, **Last run** and **Run Time**. Look here first when an agent does not behave as expected.
 
 ![AI Agent logs](./ai-05-logs.png)
+
+- **Live list**: while you look at page 1, a new run appears at the top by itself, and a running row updates when it ends. Pages 2 and later stay fixed, so you can read them without the list moving.
+- **State color**: the dot in the **State** column shows how the run went. Point at the dot to see its name.
+
+| Color | State | Meaning |
+|---|---|---|
+| Blue, blinking | **Running** | The agent is running now. **Run Time** counts up every second. |
+| Green | **Completed** | The run finished normally. |
+| Red | **Failed** | The run ended with an error. |
+| Purple | **Stopped** | The run was stopped. |
+
+- **View log**: click the **View log** button (the document icon, to the left of the edit button), the **agent name** or the row to open the log of that run, block by block.
+- **Edit** (the pencil icon) opens the agent in the [Agent editor](./02-Agent%20editor.md).
 
 ## Where to go next
 
