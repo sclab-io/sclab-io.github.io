@@ -2,20 +2,24 @@
 title: Create maps with location data
 tags:
   - Map
+  - Location
 ---
 
-![Create a web map](./48.png)
-- Add a web map in the map editor, edit the title, and click the edit button on the right. The map menu list described above appears.
-- Click the map item and select the map with the desired background. Because it is Chicago Fire station information, enlarge the map so that Chicago city can be seen larger, and then save the current location.
-- Select the data to be applied to the map from the location menu and deactivate the eye shape for the rest of the locations. Go back to the map menu and save the current location.
-- If you go back to the map editor and check it, you can see that it was applied as the last saved image.
-<br/><br/>
 
-![location is displayed](./49.jpg)
-- If you select one of the locations, detailed information about the location is displayed, and you can add actions to it. When an action is added and the location is clicked on the open screen after publication, the action is executed.
-<br/><br/>
+This example shows a store or fire-station map from a CSV file.
 
-![location action](./50.jpg)
-- Select the desired map shape from the left Map menu and set the data to apply the map of the selected shape from the location or GIS data item.
-- Look at each map menu first and see how to make a map by example.
-<br/><br/>
+1. **Make the location data.** Follow [Create location data as CSV](../04-Creating%20visualizations/01-Create%20location%20data%20as%20CSV.md).
+2. **Create a PC map.** In the **Map List** click **Leaflet** under **PC Map**, then rename the **Untitled** card and click **Edit**.
+
+   ![Map list](../05-Map%20editor%20interface/map-01-list.png)
+
+3. **Choose the background.** Click **Map** in the left menu and click **OpenStreetMap. Mapnik** (or another map).
+4. **Zoom to your area.** Drag and zoom the map until your city is large on the screen, then click **Save current zone**.
+5. **Show your data.** Click **Location** in the left menu. Turn on the **eye** icon of your location data and turn off the others.
+
+   ![Location list](../05-Map%20editor%20interface/map-06-location.png)
+
+6. **Save the view.** Return to **Map** and click **Save current zone** again.
+7. Back in the Map List, the card shows the view you saved.
+8. **Add an action (optional).** Click a point on the map. Its detail panel opens and you can click **Add Action** (see [Action setting](../08-Layout/03-Action%20setting.md)). After publishing, clicking that point runs the action.
+9. Place the map on a page with the **Map** item of the Page editor ([Map](../07-Page%20editor%20interface/04-Map.md)).

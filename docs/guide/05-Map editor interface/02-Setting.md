@@ -1,14 +1,29 @@
 ---
 title: Setting
 tags:
-  - Map Editor
+  - Map
 ---
 
-![Maps Setting](./40.png)
-- If Use Dragging is checked, drag can be used on the published screen.
-- If you check Use Pin View, an eye icon appears in the set position. This means that the eye icon appears in the same position on the published screen, and when you click this icon, only the map you want to display on the screen among multiple maps is selectively displayed.
-- Pin View Position X/Y: Set the X-axis/Y-axis coordinate position of the above-mentioned eye icon.
-- You can set an action for each location on the map.
-- If an action is set at a specific location, an action mark will appear at the set location. If Action Mark View is checked, the action mark will appear on the published screen as well and the action will be executed when the action mark is clicked. Even if the action mark is not displayed, if you click the location where the action was set, the action is executed.
-- Although the maximum and minimum values of the GIS zoom level are different for each map, the smaller the number, the larger the map appears.
-<br/><br/>
+
+Click **Setting** in the left menu to open **Map Setting**.
+
+![Map Setting](./map-03-setting.png)
+
+| Option | What it does |
+|---|---|
+| **Use Dragging** | Viewers can drag (pan) the map on the published page. |
+| **Use Pin View** | Shows an eye icon on the map. Clicking it lets viewers choose which of the overlapping maps/layers to show. |
+| **Action Mark View** | Shows a mark where an action is set. Even when hidden, clicking the place runs the action. |
+| **Chart Mark View** | Shows the marks of charts placed on the map. |
+| **Use Zoom Control** | Shows the + / − zoom buttons. |
+| **Use of marker clustering** | Groups many nearby points into one numbered circle. |
+| **Select object tracking** | The map follows the selected object. |
+| **IoT marker animation** | Animates markers of live IoT data. |
+| **Move coordinates with location data** | Moves the map to the clicked location. |
+| **Fit screen to location data** | Zooms so that all location points are visible. |
+| **Use Canvas** | Draws markers with canvas (faster for many points). |
+| **Pin View Position X / Y** | Where the eye icon is placed. |
+| **GIS Item Zoom Level** | Smallest and largest zoom level for GIS items. The smaller the number, the more of the world you see. |
+| **Zoom Step** | How much one zoom click or scroll changes the zoom level. |
+
+Click **OK >** to apply.

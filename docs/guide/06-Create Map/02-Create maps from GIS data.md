@@ -2,22 +2,19 @@
 title: Create maps from GIS data
 tags:
   - Map
+  - GIS
 ---
 
 
-![Create web map](./52.png)
-- Add a web map in the map editor, edit the title, and click the edit button on the right. Click the map item and select the map with the desired background.
-- Since it is Chicago public school location information, enlarge the map so that Chicago city can be seen larger, and then save the current location.
-- Click the CREATE GIS Data button to load the saved GIS data.
-- If you deactivate the location data activated above, it appears as follows.
-<br/><br/>
+Use GIS data to draw areas such as school districts or city boundaries.
 
-![GIS is displayed](./51.jpg)
-- Go back to the map menu and save the current location. If you go back to the map editor and check it, you can see that it was applied as the last saved image.
-- The GIS data also displays detailed information about a location when you click on one of the locations, and you can add an action to this location.
-- In the GIS data list, you can additionally add a gradient to the corresponding symbol.
-<br/><br/>
+1. Create a **PC map** and open it (see [Add a map](../05-Map%20editor%20interface/01-Add.md)).
+2. Click **Map** and choose a background. Zoom to your area and click **Save current zone**.
+3. Click **GIS Data** in the left menu, then **CREATE GIS Data** and load your file. Choose the **coordinate system** and **encoding** with the settings button if the shapes appear in the wrong place.
 
-![GIS Setting](./53.jpg)
-- Just select the Gradation Symbol Color in the Symbol Selection. Gradation level and color scheme can also be selected. Single symbols can also be set in color and line thickness.
-<br/><br/>
+   ![GIS Data list](../05-Map%20editor%20interface/map-07-gis.png)
+
+4. Turn the **eye** icon of the GIS item on. Turn off any location data you do not want to show.
+5. Return to **Map** and click **Save current zone**.
+6. Click a feature on the map to see its details and to add an action.
+7. In the GIS item settings you can use **Gradation Symbol Color** in **Symbol Selection** to color the shapes by value (choose the gradation level and color scheme). A single symbol lets you set the color and line thickness.

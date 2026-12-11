@@ -1,11 +1,15 @@
 ---
 title: Location list
 tags:
-  - Map Editor
+  - Map
 ---
 
-![Maps Location](./44.png)
-- The list of location data created through the data editor appears, and by activating the right eye icon, it can be exposed on the map.
-- If you press the edit button, you can go to the data editor and edit the location data.
-- Press the New Location button to go to the data editor and add a location.
-<br/><br/>
+
+**Location** lists the location data you created in the Data editor.
+
+![Location list](./map-06-location.png)
+
+- Click the **eye** icon of a location to show or hide it on the map.
+- Click **Search** to find a location by name.
+- **Edit** opens the Data editor so you can change the location.
+- **+ New Location** opens the Data editor to add a new one. See [Create location data](../04-Creating%20visualizations/01-Create%20location%20data%20as%20CSV.md).

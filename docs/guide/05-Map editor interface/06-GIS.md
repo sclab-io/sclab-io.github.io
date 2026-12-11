@@ -1,14 +1,17 @@
 ---
 title: GIS
 tags:
-  - Map Editor
+  - Map
 ---
 
 
-![Maps GIS data](./45.png)
-- GIS data can be exposed on the map. A list of GIS data currently imported is displayed. You can import additional GIS data by clicking CREATE GIS Data.
-- When you load GIS data, you can see that it is added as follows. You can select the coordinate system and encoding by clicking the settings button to the right of the data.
-<br/><br/>
+**GIS Data** shows map files (areas, lines, points).
 
-![Maps GIS data Setting](./46.png)
-<br/><br/>
+![GIS Data list](./map-07-gis.png)
+
+1. Click **GIS Data** in the left menu. The list shows the GIS data already loaded.
+2. Click **CREATE GIS Data** to load a new file.
+3. Click the settings button on the right of an item to select the **coordinate system** and the **encoding** of the file.
+4. Use the eye icon to show or hide the item on the map. Use **Search** to find items.
+
+For a full example see [Create maps from GIS data](../06-Create%20Map/02-Create%20maps%20from%20GIS%20data.md).

@@ -2,15 +2,13 @@
 title: Create mobile maps
 tags:
   - Map
+  - Mobile
 ---
 
 
-![Create a mobile map](./54.png)
-- A mobile map can be created in the same way. The only difference is that it is a screen that can be checked on a mobile device.
-- Click Mobile Add Map in the editor, set the title, and click the Edit button.
-<br/><br/>
+A mobile map is made the same way as a PC map but is designed for phone screens.
 
-![GIS is mobile displayed](./55.jpg)
-- Select the desired map from the map menu, create GIS data, and add data to the map. After zooming in or out appropriately, return to the map menu and save the current location.
-- If you go back to the map editor and check it, you can see that it was applied as the last saved image.
-<br/><br/>
+1. In the **Map List** click **Leaflet** (or **Mapbox**) under **Mobile Map**.
+2. Rename the new card and click **Edit**.
+3. Choose a background in **Map**, add GIS or location data, zoom to a suitable level, and click **Save current zone**.
+4. Use the map in the [Mobile editor](../10-Mobile%20Editor/Mobile%20editor.md).

@@ -1,10 +1,13 @@
 ---
 title: Element
 tags:
-  - Map Editor
+  - Map
 ---
 
 
-![Maps Element](./42.png)
-- A list of elements currently used in the map is displayed. When selected, it moves to the corresponding location on the current map.
-<br/><br/>
+**Element** lists everything on the map: locations, GIS data, rectangles, circles and polygons.
+
+![Element list](./map-04-element.png)
+
+- Use the filter tabs **ALL**, **Location**, **GIS Data**, **Rect**, **Circle**, **Polygon**, or type in **Search**.
+- Click an item to move the map to it.
