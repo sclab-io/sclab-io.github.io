@@ -4,41 +4,82 @@ tags:
   - Mobile
 ---
 
-## Mobile editor
-![Mobile editor](./77.png)
-- The mobile editor has the same configuration as the page editor used on the web.
-- You can configure the content displayed on the mobile web address and the mobile screen.
-- You can download the QR on the right and attach it to public places and necessary places to access it on mobile.
-<br/><br/>
+The **Mobile editor** builds the pages that people see on a phone. It works like the page editor of the web.
 
-## Mobile Menu setting
-![Mobile Menu setting](./78.png)
-- You can set the menu that appears on the mobile.
-- Home: Main page
-- Report: If you set this menu as 'ON', you can write a post on mobile.
-- My List: You can see the list of posts you have created.
-- Menu: If you click this item on mobile, you can see the list of currently configured pages.
-<br/><br/>
+:::tip Glossary
+- **QR code**: a square barcode that a phone camera scans to open the site.
+- **Post / report**: a message with a title, text, location and pictures that a mobile user writes.
+:::
 
-## Mobile page setting
-![Mobile page setting](./79.png)
-- If you click the left 'Pages' menu and add a page from the page list, you can add and configure a mobile page.
-- When creating a mobile page, if you set the page name to be the same as the page name in the PC editor, you can make the screen displayed on the PC and the screen displayed on the mobile device look different by using a single address depending on the device.
-<br/><br/>
+## Open the mobile editor
 
-## Mobile report
-![Mobile Form](./80.png)
-- As explained in the previous 'Form', if you set the mobile post form configuration in the 'Mobile Form' and share it through 'Publish', you can enter the 'Report' menu on the mobile and write a post.
-<br/><br/>
+In the top menu click the **Mobile Editor** icon (the pencil on a phone, second icon). The breadcrumb shows **Mobile Editor > page name** and a phone frame appears in the center.
 
-![Mobile Form](./81.png)
-- Various digital contents can be utilized, such as reporting on safety facility management, citizens’ reporting on the urban environment, and postings from mobile users.
-- Use the QR code on the right side of the mobile editor above to access mobile. Click 'Report' in the menu below and write a post.
-- 'Title': Report garbage, 'Content Title': Illegal trash throwing witness. Write it down and click the location icon in the 'Location Title' to select a location, and then click the 'Share Location' button. Add an image from your photo album and click 'Submit'.
-<br/><br/>
+![Mobile editor](./mob-01-editor.png)
 
-![Post List](./82.jpg)
-- If you click the 'Submit' button after writing a post on mobile, the post submitted by the mobile user is exposed in real-time on the web manager screen (photo, title, and content)
-- If an 'Admin Check' is checked as 'ON' in 'Mobile Form' when a mobile user submits a post, a new notification will appear on the web post list of the web administrator. If the user clicks the red receive button, a message can be sent to the author, and the status changes to completed when responding. If the manager responds, you can check the manager's response message on mobile.
-- Click the eye icon to hide the post on the map or click the pin icon to save the location.
-<br/><br/>
+- The left **MENU** is the same as in the page editor: **Setting**, **Pages**, **Layout**, **Layout Template**, **Layout List**, **Map**, **3D**, **Chart**, **Pivot**, **Table**, **i-frame**, **Youtube**, **CCTV**, **Form**, **Combine**, **SCLAB GPT**. Drag items into the layouts of the phone screen.
+- At the top right there is a **QR code** of your site. Right-click it to save it, then print it and put it where people should scan it.
+- At the bottom of the phone frame is the menu bar: **Home**, **Post**, **My List** and **Menu**.
+
+## Mobile pages
+
+Click **Pages** to add and select mobile pages.
+
+![Mobile pages](./mob-03-pages.png)
+
+If a mobile page has **exactly the same name** as a page of the PC editor, one address shows the PC page on a computer and the mobile page on a phone.
+
+## Menu Setting
+
+Click the round **Menu Setting** button at the bottom left of the phone frame.
+
+![Menu Setting](./mob-02-menu-setting.png)
+
+| Switch | Meaning |
+|---|---|
+| **All Menu** | Turns all items on or off at once. |
+| **Home** | The main page. |
+| **Post** | **ON** lets users write posts (reports) on the phone. |
+| **My List** | The list of posts the user wrote. |
+| **Menu** | Shows the list of pages. |
+
+Click **Complete** to save.
+
+## Post (report) screen
+
+Click **Post** in the phone menu bar to see the report screen. Click **Edit form** (at the left) to change it.
+
+![Report screen](./mob-04-report.png)
+
+The window **MOBILE FORM** opens.
+
+![Mobile Form](./mob-05-mobile-form.png)
+
+| Item | Meaning |
+|---|---|
+| **Admin Check** | **ON**: the administrator can reply after checking the post. |
+| **Use related post** | **ON**: while writing, the user may select earlier posts as related posts. |
+| **Title** | The title of the post. Always required; you can change its label text. |
+| **Content Title** | The body of the post. Always required. |
+| **Location Title** | The user picks a location on the map (**Share Location**). Always required. You can add an image for the pin. |
+| **Picture Title** | The user adds up to 5 pictures. |
+
+These items cannot be removed or copied. Click **Add** to add more fields and choose the type:
+
+![Add a label](./mob-06-add-label.png)
+
+**Short Answer**, **Long Sentence**, **Category** (the user picks one of your categories), **Link**, **Youtube Link**, **Date** and **Time**. The added fields can be copied, deleted or hidden. Click **OK >** to save.
+
+:::note
+Some captions of this window (**Title**, **Content Title**, **Location Title**, **Picture Title**) stay in English also in the Korean screen.
+:::
+
+## Use it on a phone
+
+1. Click **Publish**.
+2. Scan the QR code with the phone, or open your site address on the phone.
+3. Tap **Post**, fill in the title, content, location (**Share Location**) and pictures, and tap **Submit**.
+4. In the web admin screen the post appears in real time with its picture, title and content. If **Admin Check** is **ON**, a new notification appears; the administrator can send a reply to the writer, the status changes to completed, and the writer reads the reply on the phone.
+5. In the post list, the eye icon hides the post on the map and the pin icon saves its location.
+
+Typical uses: reporting broken facilities, citizens' reports about the city environment, or any post written by mobile users.
