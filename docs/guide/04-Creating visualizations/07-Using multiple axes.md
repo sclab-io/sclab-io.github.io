@@ -1,35 +1,14 @@
 ---
-title: Using multiple axes 
+title: Using multiple axes
 tags:
   - Visualizations
-  - API
-  - Data Table 
+  - Multi axis
 ---
 
-![Data Hexagon](./04_06.png)
-- Click the chart shape on the left of the hexagon icon on the right of the hexagon icon of API, IoT, and CSV files.
-<br/><br/>
+Use **multi axis** when you want to compare values with different scales, for example Sales (thousands) and Temperature (tens) in one chart.
 
-![Chart Selection](./04_07.png)
-- •	Select the type of chart you want to create and click Next Step. Here we choose Bar Char.
-<br/><br/>
-
-![Multi-axis setting](./04_08.png)
-- Select whether to expose the legend of the chart.
-- You can adjust the starting point and the number of characters shown in a row.
-- Select a chart color combination from the chart color scheme.
-- If you check the multi-axis at the top right of column data, the column data method at the bottom changes to the multi-column data method setting method.
-- If you select data from column data and enter a unit, the unit appears in multi-column data.
-- If you select the data you want to set as chart 0 at the top right of the column data, the chart standard is set.
-- Select row data.
-- If necessary, data can be arranged in ascending or descending order, or a threshold can be set. Set the data to set the threshold, name, value, and color of the threshold.
-<br/><br/>
-
-![Multi-axis preview](./04_09.png)
-- After checking the chart, enter the name and click the Save button.
-<br/><br/>
-
-![Multi-axis Hexagon](./04_10.png)
-- You can see that a chart icon is created to the right of the hexagon icon.
-
-<br/><br/>
+1. Open the chart editor ([guide](./02-Create%20a%20bar%20chart.md)) and choose a **Bar** or **Line** type.
+2. In **Row data** select two or more values (for example Sales and Temperature).
+3. In **Chart settings** > **Axis settings** turn **Multi axis** **ON**.
+4. Enter a **Unit** for each value and set the **Axis value** min/max if needed. Choose which value is drawn as the base chart.
+5. Check the **Preview**, type a name and click **Save**.

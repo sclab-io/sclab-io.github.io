@@ -1,40 +1,25 @@
 ---
-title: Create Data Table 
+title: Create Data Table
 tags:
   - Visualizations
-  - API
-  - Data Table 
+  - Data Table
 ---
 
-![Create Data Table](./04_01.png)
-- Import API, IoT, and CSV files.
-- Let's create a data table by clicking the table icon at the hexagon's top.
-<br/><br/>
+A **table** shows rows of data as a grid. It works with CSV, API, IoT and other data.
 
-![Create Data Table popup](./04_02.png)
-- Set column selection, table header, row, hangover effect, table-border, paging, and threshold to visualize API, IoT, and CSV data in a table format.
-<br/><br/>
+1. In the **Data editor**, click a data hexagon and then the **table** icon.
+2. The table editor opens.
 
-![Data Table setting 1](./04_03.png)
-- Search: Set whether to expose the function of the search button for the data in the data table and the location of the search exposure.
-- Column selection: Tables are created from left to right according to the selection order.
-- Table header settings: Set the background color, height, spacing, line thickness and color, and font size, style, and color of the table header.
-- Row settings: Set the background color, height, spacing, line thickness, and color, font size, style, and color of even and odd rows.
-- Set the hangover effect: Set the row color, border thickness, and color when the mouse is over.
-<br/><br/>
+![Table editor](./viz-07-table-editor.png)
 
-![Data Table setting 2](./04_04.png)
-- Table border setting: Set the table border thickness and color.
-- Paging: You can set the page to scroll and to page and select and set the paging at the bottom from the 5, 7, and 10 buttons.
-- Threshold setting: Threshold setting is the same as other charts, and alarms and actions can be applied.
-<br/><br/>
-
-![Data Table preview](./04_05.png)
-- The number of data rows displayed in a table varies depending on the layout.
-- After checking the preview of the set data table, enter the table name and save.
-<br/><br/>
-
-![Data Table Hexagon](./04_06.png)
-- You can see that a chart icon is created to the right of the hexagon icon.
-
-<br/><br/>
+3. Type a **table name**.
+4. Under **Data mapping** click **Select** to choose the columns. Columns appear from left to right in the order you select them. The buttons **+ Sparklines**, **+ Progress Bar** and **+ Button** add a mini line chart, a progress bar or a clickable button column. Tick **Use image** or **Use link** to show a column as a picture or a link. **Using dynamic columns** and **Data transpose** work as in the chart editor.
+5. Use **Table settings** on the right:
+   - **General**: **Download data from SITE**.
+   - **Table Setting**: outer line width and color.
+   - **Header setting**: background color, height, spacing, line, font size/color/style, alignment, **Disable sort**; and **Invisible Header** to hide the header.
+   - **Rows setting**: odd/even row colors, height, spacing, line, font.
+   - **Rows hover effects setting**: color and line when the mouse is over a row.
+   - **Color**, **Display**: per-column colors, alignment, **Column width** (default/min/max or per column), **Search** and **Page numbering**.
+6. **Threshold setting** is the same as in charts and can trigger alarms and actions.
+7. Click **Save**. The number of rows shown depends on the layout size on the page.

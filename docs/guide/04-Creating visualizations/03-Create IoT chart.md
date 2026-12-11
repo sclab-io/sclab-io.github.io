@@ -5,16 +5,11 @@ tags:
   - IoT
 ---
 
+IoT data (see [IoT](../03-Load%20Data/02-IoT.md)) arrives continuously, so IoT charts can update **live**.
 
-![IoT Line Chart](./31.png)
-- Select the chart icon to the right of the yellow-green hexagon that was just created.
-- Choose a line chart (white version) among the chart types and click the Next step.
-- IoT charts are available in real time. If you check the Time Series, when you drop the chart in the layout, you can search by time/date interval with LIVE display as shown below.
-<br/><br/>
-
-![Create a Line chart](./32.png)
-- Set the data to set the threshold and the threshold name, value, and color.
-- Click Next Step, check the chart, and then click the Save button.
-- You can see that one more chart icon has been created to the right of the yellow-green IoT hexagon icon.
-![Create Line chart hexagon](./34.png)
-<br/><br/>
+1. In the **Data editor**, click the yellow-green **MQTT Data** hexagon and then the **chart** icon.
+2. Choose a line chart (for example **Line (White)** or **Basic Line**) in the **Chart list**.
+3. Map the **Columns data** (usually the time field) and the **Row data** (the measured value). See [the chart editor guide](./02-Create%20a%20bar%20chart.md) for every field.
+4. For live charts, tick the **Time series** option in the chart settings. When the chart is on a page, viewers can search by time or date range and watch the **LIVE** display.
+5. Optionally set a **Threshold setting** (name, value, color) to highlight dangerous values.
+6. Enter a chart name and click **Save**. A chart hexagon appears next to the IoT hexagon.

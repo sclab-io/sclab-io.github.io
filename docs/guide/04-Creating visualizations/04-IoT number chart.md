@@ -5,14 +5,13 @@ tags:
   - IoT
 ---
 
-- Select Number Chart from Chart Type and click Next Step.
-- Click the green select button to select the data to be displayed on the chart. Here, if you select the last number 93 as shown in the picture below, the last number will always be displayed in the number chart. If you select the first number 21, the first number is always displayed.
-![IoT Number Chart](./33.png)
-<br/><br/>
+A **number chart** shows one big value, for example the latest temperature.
 
-![Create a Number chart](./36.png)
-- Select the color of the data, the name and color of the title, and adjust the size of the number chart at the top.
-- Next, enter a name for the number chart, check the chart, and click the Save button.
-- You can see that there is an additional number chart icon under the chart icon created earlier.
-![Create Number chart hexagon](./37.png)
-<br/><br/>
+![Number chart editor](./viz-09-number-chart.png)
+
+1. In the chart editor choose the **Text** type in the **Chart list**.
+2. Under **Selection data** click the green **Select** button and pick the value to show. Picking the last value always shows the newest number; picking the first value always shows the first one.
+3. Type a **Title** in **Title setting**.
+4. In **Chart settings** set the **Data setting** (color, font size, bold, **No Use Comma**), the **Unit setting** (unit text, color, size, alignment), the **Title setting** (color, size) and the **Alignment**.
+5. Optionally use **Threshold setting** and **Add Action**.
+6. Enter a chart name and click **Save**. A new chart hexagon appears.
