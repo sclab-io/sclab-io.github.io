@@ -1,30 +1,174 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
+/* SCLAB docs theme — teal/blue brand taken from the SCLAB logo gradient (#67b7a3 → #037dc2) and Studio teal (#15a5b7). */
 
-/* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
-  --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --sc-teal: #15a5b7;
+  --sc-blue: #037dc2;
+  --sc-mint: #67b7a3;
+  --sc-ink: #0b1f2a;
+
+  --ifm-color-primary: #0b8ea0;
+  --ifm-color-primary-dark: #0a8091;
+  --ifm-color-primary-darker: #097989;
+  --ifm-color-primary-darkest: #07636f;
+  --ifm-color-primary-light: #0d9cb0;
+  --ifm-color-primary-lighter: #0ea4b8;
+  --ifm-color-primary-lightest: #17bcd2;
+
+  --ifm-font-family-base: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --ifm-heading-font-family: var(--ifm-font-family-base);
+  --ifm-font-family-monospace: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace;
+  --ifm-font-size-base: 16px;
+  --ifm-line-height-base: 1.75;
+  --ifm-heading-font-weight: 700;
+  --ifm-code-font-size: 88%;
+  --ifm-global-radius: 10px;
+  --ifm-code-border-radius: 6px;
+  --ifm-navbar-height: 4rem;
+  --ifm-background-color: #ffffff;
+  --ifm-footer-background-color: #0b1f2a;
+  --ifm-toc-border-color: rgba(11, 31, 42, 0.08);
+  --ifm-menu-color-background-active: rgba(21, 165, 183, 0.1);
+  --ifm-menu-color-background-hover: rgba(21, 165, 183, 0.06);
+  --docusaurus-highlighted-code-line-bg: rgba(21, 165, 183, 0.12);
+
+  --sc-border: rgba(11, 31, 42, 0.1);
+  --sc-surface: #f5f9fb;
+  --sc-shadow: 0 1px 2px rgba(11, 31, 42, 0.05), 0 8px 24px -8px rgba(11, 31, 42, 0.15);
+  --sc-gradient: linear-gradient(120deg, var(--sc-mint), var(--sc-teal) 45%, var(--sc-blue));
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
-[data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+[data-theme='dark']:root {
+  --ifm-color-primary: #3cc9db;
+  --ifm-color-primary-dark: #22c0d4;
+  --ifm-color-primary-darker: #1fb5c8;
+  --ifm-color-primary-darkest: #1994a3;
+  --ifm-color-primary-light: #5bd3e2;
+  --ifm-color-primary-lighter: #6cd7e5;
+  --ifm-color-primary-lightest: #93e3ee;
+  --ifm-background-color: #0a1820;
+  --ifm-background-surface-color: #0f2029;
+  --ifm-navbar-background-color: rgba(10, 24, 32, 0.8);
+  --ifm-footer-background-color: #06111a;
+  --ifm-toc-border-color: rgba(255, 255, 255, 0.08);
+  --ifm-menu-color-background-active: rgba(60, 201, 219, 0.12);
+  --ifm-menu-color-background-hover: rgba(60, 201, 219, 0.07);
+  --docusaurus-highlighted-code-line-bg: rgba(60, 201, 219, 0.15);
+  --sc-border: rgba(255, 255, 255, 0.1);
+  --sc-surface: #0f2029;
+  --sc-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -8px rgba(0, 0, 0, 0.6);
 }
+
+html { -webkit-font-smoothing: antialiased; }
+body { letter-spacing: -0.005em; word-break: keep-all; overflow-wrap: break-word; }
+
+/* ---------- Navbar ---------- */
+.navbar {
+  backdrop-filter: saturate(180%) blur(14px);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: none;
+  border-bottom: 1px solid var(--sc-border);
+}
+[data-theme='dark'] .navbar { background-color: var(--ifm-navbar-background-color); }
+.navbar__title { font-weight: 800; letter-spacing: -0.02em; }
+.navbar__logo { height: 1.9rem; margin-right: 0.5rem; }
+.navbar__link { font-weight: 600; font-size: 0.95rem; }
+.navbar__link--active { color: var(--ifm-color-primary); }
+
+/* ---------- Typography ---------- */
+.markdown > h1:first-child { font-size: 2.4rem; letter-spacing: -0.03em; margin-bottom: 1.5rem; }
+.markdown h2 {
+  font-size: 1.6rem; letter-spacing: -0.02em;
+  margin-top: 2.8rem; padding-top: 1.6rem;
+  border-top: 1px solid var(--sc-border);
+}
+.markdown h3 { font-size: 1.25rem; margin-top: 2rem; }
+.markdown a:not(.button) { text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.markdown li > p { margin-bottom: 0.5rem; }
+.theme-doc-markdown { max-width: 52rem; }
+.markdown strong { font-weight: 700; }
+
+/* ---------- Sidebar ---------- */
+.theme-doc-sidebar-container { border-right: 1px solid var(--sc-border) !important; }
+.menu__link { border-radius: 8px; font-size: 0.93rem; }
+.menu__link--active:not(.menu__link--sublist) {
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 var(--ifm-color-primary);
+  border-radius: 0 8px 8px 0;
+}
+.table-of-contents__link--active { font-weight: 600; }
+
+/* ---------- Images ---------- */
+.markdown img {
+  border-radius: 12px;
+  border: 1px solid var(--sc-border);
+  box-shadow: var(--sc-shadow);
+}
+.markdown a img, .markdown p > img + img { margin-top: 0; }
+.markdown img[src$='.svg'] { box-shadow: none; border: 0; }
+.medium-zoom-overlay, .medium-zoom-image--opened { z-index: 1000; }
+
+/* ---------- Code ---------- */
+code { border: 1px solid var(--sc-border); background: var(--sc-surface); }
+[data-theme='dark'] code { background: rgba(255, 255, 255, 0.06); }
+pre code, [class*='codeBlockContainer'] code { border: 0; background: transparent; }
+div[class*='codeBlockContainer'] {
+  border-radius: 12px;
+  border: 1px solid var(--sc-border);
+  box-shadow: var(--sc-shadow);
+  overflow: hidden;
+}
+div[class*='codeBlockTitle'] { font-weight: 600; font-size: 0.85rem; border-bottom: 1px solid var(--sc-border); }
+
+/* ---------- Tables ---------- */
+.markdown table {
+  display: table; width: 100%;
+  border-collapse: separate; border-spacing: 0;
+  border: 1px solid var(--sc-border); border-radius: 12px; overflow: hidden;
+  font-size: 0.93rem;
+}
+.markdown table th {
+  background: var(--sc-surface); font-weight: 700; text-align: left;
+  border: 0; border-bottom: 1px solid var(--sc-border);
+}
+.markdown table td { border: 0; border-bottom: 1px solid var(--sc-border); }
+.markdown table tr:last-child td { border-bottom: 0; }
+.markdown table tr:nth-child(2n) { background: transparent; }
+[data-theme='dark'] .markdown table tr:nth-child(2n) { background: transparent; }
+
+/* ---------- Admonitions ---------- */
+.alert {
+  border: 1px solid var(--sc-border);
+  border-left-width: 4px;
+  border-radius: 12px;
+  box-shadow: none;
+  --ifm-alert-padding-horizontal: 1.1rem;
+  --ifm-alert-padding-vertical: 0.9rem;
+}
+.alert--info { background: rgba(3, 125, 194, 0.06); border-left-color: var(--sc-blue); }
+.alert--secondary, .alert--success { background: rgba(21, 165, 183, 0.07); }
+.alert--success { border-left-color: var(--sc-teal); }
+.alert--warning { background: rgba(245, 158, 11, 0.08); }
+.alert--danger { background: rgba(220, 53, 69, 0.07); }
+[data-theme='dark'] .alert { background-color: rgba(255, 255, 255, 0.04); }
+.alert [class*='admonitionHeading'] { text-transform: none; letter-spacing: 0; font-size: 0.95rem; font-weight: 700; }
+
+/* ---------- Pagination, tags, buttons ---------- */
+.pagination-nav__link {
+  border-radius: 12px; border: 1px solid var(--sc-border);
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+.pagination-nav__link:hover { border-color: var(--ifm-color-primary); transform: translateY(-2px); box-shadow: var(--sc-shadow); }
+.theme-doc-footer-tags-row .tag, .tag_zVej { border-radius: 999px; }
+.button { border-radius: 10px; font-weight: 600; }
+.breadcrumbs__link { border-radius: 6px; }
+
+/* ---------- Footer ---------- */
+.footer { padding: 3.5rem 0 2.5rem; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.footer__title { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sc-mint); font-weight: 700; }
+.footer__link-item { color: rgba(255, 255, 255, 0.72); transition: color 0.15s; }
+.footer__link-item:hover { color: #fff; text-decoration: none; }
+.footer__copyright { color: rgba(255, 255, 255, 0.5); font-size: 0.85rem; }
+
+::selection { background: rgba(21, 165, 183, 0.25); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

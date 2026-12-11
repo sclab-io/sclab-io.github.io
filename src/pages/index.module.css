@@ -1,23 +1,26 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
-
-.heroBanner {
-  padding: 4rem 0;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
+.hero { position: relative; overflow: hidden; padding: 5.5rem 0 5rem; background: linear-gradient(180deg, #f3fafb 0%, var(--ifm-background-color) 100%); }
+[data-theme='dark'] .hero { background: linear-gradient(180deg, #0c2430 0%, var(--ifm-background-color) 100%); }
+.grid {
+  position: absolute; inset: 0;
+  background-image: linear-gradient(var(--sc-border) 1px, transparent 1px), linear-gradient(90deg, var(--sc-border) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 70% 80% at 60% 30%, #000 20%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 80% at 60% 30%, #000 20%, transparent 75%);
 }
-
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
-}
-
-.buttons {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.glow { position: absolute; width: 640px; height: 640px; right: -160px; top: -240px; border-radius: 50%; background: radial-gradient(circle, rgba(21,165,183,0.28), rgba(3,125,194,0.12) 45%, transparent 70%); filter: blur(10px); }
+.heroInner { position: relative; display: grid; grid-template-columns: minmax(0,1.05fr) minmax(0,1fr); gap: 3rem; align-items: center; }
+.badge { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.3rem 0.8rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; color: var(--ifm-color-primary-darker); background: rgba(21,165,183,0.1); border: 1px solid rgba(21,165,183,0.25); }
+[data-theme='dark'] .badge { color: var(--ifm-color-primary-lighter); }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--sc-teal); box-shadow: 0 0 0 4px rgba(21,165,183,0.2); }
+.title { font-size: clamp(2.4rem, 5vw, 3.8rem); line-height: 1.12; letter-spacing: -0.04em; margin: 1.2rem 0; font-weight: 800; }
+.gradientText { background: var(--sc-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.subtitle { font-size: 1.15rem; line-height: 1.7; max-width: 34rem; color: var(--ifm-color-emphasis-700); }
+.buttons { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-top: 2rem; }
+.buttons :global(.button--primary) { background: var(--sc-gradient); border: 0; color: #fff; box-shadow: 0 8px 24px -6px rgba(3,125,194,0.5); }
+.ghost { border: 1px solid var(--sc-border); background: var(--ifm-background-color); color: var(--ifm-font-color-base); }
+.ghost:hover { border-color: var(--ifm-color-primary); color: var(--ifm-color-primary); text-decoration: none; }
+.heroVisual, .heroText { min-width: 0; }
+@media (max-width: 996px) {
+  .hero { padding: 3.5rem 0; }
+  .heroInner { grid-template-columns: minmax(0,1fr); gap: 2.5rem; }
 }

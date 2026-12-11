@@ -8,6 +8,18 @@ const darkCodeTheme = require('prism-react-renderer/themes/dracula');
 const config = {
   title: 'SCLAB Documents',
   favicon: 'img/favicon.ico',
+  tagline: 'Visualize data, build dashboards and digital twins — without code.',
+
+  headTags: [
+    {tagName: 'link', attributes: {rel: 'preconnect', href: 'https://cdn.jsdelivr.net', crossorigin: 'anonymous'}},
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'stylesheet',
+        href: 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css',
+      },
+    },
+  ],
 
   // Set the production url of your site here
   url: 'https://docs.sclab.io',
@@ -65,6 +77,7 @@ const config = {
     ({
       // Replace with your project's social card
       image: 'img/logo_large.png',
+      colorMode: {respectPrefersColorScheme: true},
       navbar: {
         title: 'SCLAB Documents',
         logo: {

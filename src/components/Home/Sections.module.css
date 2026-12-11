@@ -1,0 +1,22 @@
+.section { padding: 5rem 0; }
+.alt { background: var(--sc-surface); border-top: 1px solid var(--sc-border); }
+.eyebrow { color: var(--ifm-color-primary); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.5rem; }
+.h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); letter-spacing: -0.03em; max-width: 36rem; margin-bottom: 2.5rem; line-height: 1.25; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 1.25rem; }
+.card {
+  position: relative; display: block; padding: 1.5rem; border-radius: 16px;
+  background: var(--ifm-background-surface-color); border: 1px solid var(--sc-border);
+  color: inherit; transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: var(--sc-shadow); border-color: var(--ifm-color-primary); text-decoration: none; color: inherit; }
+.card h3 { font-size: 1.1rem; margin: 1rem 0 0.4rem; letter-spacing: -0.02em; }
+.card p { font-size: 0.92rem; line-height: 1.6; color: var(--ifm-color-emphasis-700); margin: 0; }
+.icon { display: inline-flex; width: 48px; height: 48px; align-items: center; justify-content: center; border-radius: 12px; color: #fff; background: var(--sc-gradient); }
+.more { position: absolute; top: 1.5rem; right: 1.5rem; opacity: 0; transform: translateX(-6px); transition: 0.2s; color: var(--ifm-color-primary); font-weight: 700; }
+.card:hover .more { opacity: 1; transform: none; }
+.guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 1.25rem; }
+.guide { display: flex; gap: 1rem; padding: 1.4rem; border-radius: 16px; border: 1px solid var(--sc-border); background: var(--ifm-background-color); color: inherit; transition: 0.2s; }
+.guide:hover { border-color: var(--ifm-color-primary); box-shadow: var(--sc-shadow); text-decoration: none; color: inherit; transform: translateY(-3px); }
+.num { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.04em; background: var(--sc-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.guide h3 { font-size: 1.05rem; margin: 0 0 0.3rem; }
+.guide p { font-size: 0.9rem; margin: 0; color: var(--ifm-color-emphasis-700); line-height: 1.55; }
