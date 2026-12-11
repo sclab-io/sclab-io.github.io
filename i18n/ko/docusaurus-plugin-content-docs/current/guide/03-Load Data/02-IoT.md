@@ -15,9 +15,8 @@ tags:
 - 토픽을 입력하고 토픽 생성 버튼을 누르면 아래와 같이 IoT 서버 관련 정보가 생성됨을 알 수 있다.
 <br/><br/>
 
-![IoT Server Add](./26.png)
+![SCLAB IoT Server](./data-10-iot-server.png)
 
-![IoT Polycon Add](./28.jpg)
 - 데이터 편집기로 들어가보면 주황색 IoT 서버 아이콘이 생성된 것을 볼 수 있다.
 - 데이터 편집기에서도 IoT 서버 설정이 가능하다. 아래서 간략히 설명하겠다.
 <br/><br/>
@@ -40,9 +39,6 @@ tags:
 - IoT 데이터 이름을 입력하고 IoT 서버를 선택하고 Topic을 선택한다. 스택 크기 입력 후 연결 버튼 클릭하면 실시간 데이터를 확인할 수 있다. 스택 크기는 데이터의 실시간 노출 수를 말한다.
 - Root path 밑에 A모양 버튼을 클릭하면 Path와 Label이 나타난다.
 - 하단에 저장버튼을 클릭하면 데이터 화면에 연두색 IoT 데이터 육각형이 생성된다.
-<br/><br/>
-
-![IoT Polycon](./30.jpg)
 <br/><br/>
 
 <iframe width="100%" height="640" src="https://www.youtube.com/embed/peMHHOM_078" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>

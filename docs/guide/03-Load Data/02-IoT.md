@@ -15,9 +15,8 @@ tags:
 - If you enter a topic and click the Generate Topic button, you can see that IoT server-related information is created as shown below.
 <br/><br/>
 
-![IoT Server Add](./26.png)
+![SCLAB IoT Server](./data-10-iot-server.png)
 
-![IoT Polycon Add](./28.jpg)
 - If you go to the data editor, you can see that an orange IoT server icon has been created. IoT server setting is also possible in the data editor. This will be briefly described below.
 <br/><br/>
 
@@ -36,9 +35,6 @@ tags:
 - Enter the IoT data name, select the IoT server, and the topic. After entering the stack size, click the Connect button to check the real-time data. Stack size refers to the number of real-time exposures of data.
 - Click the A-shaped button under the Root path to display the Path and Label.
 - Clicking the SAVE button at the bottom creates a yellow-green IoT data hexagon on the data screen.
-<br/><br/>
-
-![IoT Polycon](./30.jpg)
 <br/><br/>
 
 <iframe width="100%" height="640" src="https://www.youtube.com/embed/UslT5QqTucI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
