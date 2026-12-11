@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunksclab_docs=self.webpackChunksclab_docs||[]).push([[1764],{8220:e=>{e.exports=JSON.parse('{"tag":{"label":"CCTV","permalink":"/docs/tags/cctv","allTagsPath":"/docs/tags","count":1,"items":[{"id":"guide/Page editor interface/CCTV","title":"CCTV","description":"CCTV list","permalink":"/docs/guide/Page editor interface/CCTV"}],"unlisted":false}}')}}]);
