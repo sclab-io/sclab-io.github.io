@@ -1,11 +1,14 @@
 ---
 title: Map
 tags:
-  - Page Editor
+  - Page
+  - Map
 ---
 
 
-![Pages editor Map](./63.png)
-- A list of currently produced maps is displayed, and maps can be imported by dragging and dropping. If you click the edit icon on the right, you can go to the corresponding map screen and edit the map.
-- If you press the 'New Map' button, you can go to the map editor screen and create a new map.
-<br/><br/>
+![Map list](./pg-06-map.png)
+
+1. Click **Map** in the left menu. The maps made in the [Map editor](../05-Map%20editor%20interface/01-Add.md) are listed.
+2. Drag a map onto a layout to show it there.
+3. Click the **edit** icon on the right of a map to open that map in the Map editor.
+4. **New Map** opens the Map editor to create a new map.

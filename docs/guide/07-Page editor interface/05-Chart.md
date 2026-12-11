@@ -1,10 +1,14 @@
 ---
 title: Chart
 tags:
-  - Page Editor
+  - Page
+  - Chart
 ---
 
-![Pages editor Chart](./64.png)
-- All charts currently created are displayed, and charts can be imported by dragging and dropping. If you click the icon on the right, you can go to the data editor screen and edit the corresponding chart.
-- If you click the Add 'New Chart' button below, you can go to the data editor screen and create additional charts.
-<br/><br/>
+
+![Chart list](./pg-08-chart.png)
+
+1. Click **Chart** in the left menu. All charts created in the [Data editor](../03-Load%20Data/00-Data%20editor%20overview.md) are listed.
+2. Drag a chart onto a layout.
+3. Click the icon on the right of a chart to open it in the Data editor.
+4. **New Chart** goes to the Data editor to create another chart. See [the chart editor guide](../04-Creating%20visualizations/02-Create%20a%20bar%20chart.md).

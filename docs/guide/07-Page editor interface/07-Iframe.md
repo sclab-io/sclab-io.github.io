@@ -1,18 +1,20 @@
 ---
-title: Iframe
+title: i-frame
 tags:
-  - Page Editor
+  - Page
+  - iframe
 ---
 
 
-![Pages editor i-frame](./66.png)
-- All the current i-frame lists are displayed, and i-frames can be imported into the layout by drag and drop. If you click the edit icon, you can edit the i-frame.
-- If you click the trash can icon, the i-frame is deleted, and the content applied to the layout is also deleted.
-- The weather widget, time widget, CCTV, road view, web page, etc., can be applied to the layout using the i-frame.
-- If you click the i-frame icon and click the 'Create i-frame' button in the i-frame list, the following pop-up appears.
-<br/><br/>
+![i-frame list](./pg-11-iframe.png)
 
+An **i-frame** shows another web page or a piece of HTML inside a layout, such as a weather widget, a clock, a web page or a road view.
 
-![Pages editor Create i-frame](./67.png)
-- After entering the title, select from two methods, Address and Html, enter it in the Contents area, and click the 'Complete' button to add it to the i-frame list.
-<br/><br/>
+1. Click **i-frame** in the left menu. The i-frames you made are listed.
+2. Drag one onto a layout.
+3. The **edit** icon changes it. The **trash can** deletes it and also removes it from every layout that uses it.
+4. Click **Create i-frame** to make a new one.
+
+![Create i-frame](./pg-18-create-iframe.png)
+
+5. Enter a **title**, choose **Address** (a web address) or **Html** (HTML code), type it in the **Contents** area and click **Complete >**.
