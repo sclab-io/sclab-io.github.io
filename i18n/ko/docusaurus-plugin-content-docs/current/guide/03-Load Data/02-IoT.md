@@ -23,7 +23,7 @@ tags:
 <br/><br/>
 
 ## IoT 서버 세팅
-![IoT Setting](./27.png)
+![MQTT Broker setup](./data-05-mqtt-broker.png)
 - 데이터 편집기에서 주황색 육각형 Server 라고 되어 있는 아이콘을 끌어다 놓으면 위와 같은 팝업이 뜬다.
 - mqtts://, mqtt://, 확인 후 IoT 주소와 Port와 IoT 서버 이름과 클라이언트 ID 입력
 - Topic 및 Label 도 입력한다.
@@ -35,7 +35,7 @@ tags:
 
 ## IoT 데이터 세팅
 
-![IoT Data Setting](./29.png)
+![IoT data setup](./data-03-iot.png)
 - 데이터 편집기에서 IoT 아이콘을 끌어다 놓으면 위와 같은 팝업이 뜬다.
 - IoT 데이터 이름을 입력하고 IoT 서버를 선택하고 Topic을 선택한다. 스택 크기 입력 후 연결 버튼 클릭하면 실시간 데이터를 확인할 수 있다. 스택 크기는 데이터의 실시간 노출 수를 말한다.
 - Root path 밑에 A모양 버튼을 클릭하면 Path와 Label이 나타난다.

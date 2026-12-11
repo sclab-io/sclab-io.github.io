@@ -22,7 +22,7 @@ tags:
 <br/><br/>
 
 ## IoT server setup
-![IoT Setting](./27.png)
+![MQTT Broker setup](./data-05-mqtt-broker.png)
 - If you drag and drop the orange hexagon Server icon from the data editor, a popup like the one above will appear.
 - After checking mqtts://, mqtt://, enter the IoT address, Port, IoT server name, and client ID. Enter the Topic and Label as well.
 - In the Security tab, enter your username and password. SSL/TLS and messages can also be modified. Click Connect and check the status at the bottom: ONLINE
@@ -31,7 +31,7 @@ tags:
 
 ## IoT data setting
 
-![IoT Data Setting](./29.png)
+![IoT data setup](./data-03-iot.png)
 - If you drag and drop the IoT icon from the data editor, a popup like the one above will appear.
 - Enter the IoT data name, select the IoT server, and the topic. After entering the stack size, click the Connect button to check the real-time data. Stack size refers to the number of real-time exposures of data.
 - Click the A-shaped button under the Root path to display the Path and Label.

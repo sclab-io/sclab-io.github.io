@@ -6,7 +6,19 @@ tags:
 ---
 
 
-![Get API data](./21.png)
+![Add API data](./data-02-api.png)
+
+Fields in the **API** window:
+
+| Field | Meaning |
+| --- | --- |
+| **API Name** | A name you will recognize in the data list. |
+| **Use polling type / interval** | *No use polling* loads the data once. Choose a polling option and the number of minutes to **reload the data automatically** on a schedule. |
+| **GET / POST... + URL** | The method and the web address of the API. Click **SEND** to test it. |
+| **Params / Headers / Body / Setting** | Extra values sent with the request: query parameters, headers (for example an authorization token), a body for POST, and advanced settings. See *Variable Types* below. |
+| **Pretty / Raw** | The answer received from the API, formatted or as plain text. |
+| **Root path** (right) | Tells SCLAB which part of the answer is the list of rows. See the steps below. |
+
 - If you drag and drop the API icon, a pop-up window will appear as shown above.
 - Enter the API name, enter the API address next to GET, and click Send.
 - Detailed data appears on the Pretty side below.

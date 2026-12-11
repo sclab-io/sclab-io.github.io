@@ -5,15 +5,33 @@ tags:
   - CSV
 ---
 
-- If you drag and drop the CSV icon and drag it, a screen to open the file appears.
-- You can load a file previously stored on your computer or download public data open to citizens(ex) Chicago Data Portal.
-![CSV data Integration](./13.png)
-- When you load a file, a hexagon-shaped icon appears. The file name is displayed on the left hexagon, and the right hexagon is a toolbar for creating locations, charts, and pivots. If you click the center of the left hexagon, a green circle appears in the center, and you can move the icon by clicking and dragging it.
-<br/><br/>
+A **CSV** file is a plain spreadsheet file (you can create it from Excel with *Save as CSV*). It is the easiest way to start.
 
-![CSV Polycon](./14.png)
-- If you click the hexagon on the left, four icons appear. The first icon is a title modification, the second is a deletion, the third is a file download button, and the fourth is a reupload button.
-<br/><br/>
+## Upload a CSV file
+
+1. Open the **Data** editor (see [Data editor overview](./00-Data%20editor%20overview.md)).
+2. In the **MENU**, drag the **CSV** item onto the board and drop it.
+3. A file picker opens. Choose a CSV file on your computer. You can also download open data, for example from a city data portal, and use it.
+4. A blue hexagon with the file name appears on the board. Your data is ready.
+
+![CSV data hexagon](./data-14-csv-hex.png)
+
+Click the hexagon to show a small toolbar below it. From left to right:
+
+| Button | What it does |
+| --- | --- |
+| Table | Shows the data in a table so you can check it. |
+| Trash | Deletes this data. Charts made from it stop working. |
+| Download | Downloads the data as a file. |
+| Upload | Replaces the data with a new file. Charts built on it update automatically. |
+
+:::tip Tips for a clean CSV
+- Put the column names in the first row.
+- Use one value per cell (no merged cells).
+- Dates such as `2026-06` or `2026-06-30` are recognized as dates.
+:::
+
+Next, click the **chart**, **table**, **pivot** or **location** icon next to the hexagon to visualize the data: see [Creating visualizations](../04-Creating%20visualizations/02-Create%20a%20bar%20chart.md).
 
 ## CSV Data Flow
 ![CSV Data flow](./CSV.png)
