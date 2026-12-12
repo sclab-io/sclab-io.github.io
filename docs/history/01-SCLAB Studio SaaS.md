@@ -4,6 +4,40 @@ tags:
   - History
 ---
 
+## Release v2.0.7, 2026-12-13
+
+### New Features
+* AI agent logs now store the variable values that were filled in while the agent ran
+
+### Bug Fixes
+* Threshold and action AI agent runs again require the agent to be enabled and runnable from actions — a disabled agent is no longer run by an action
+
+## Release v2.0.6, 2026-12-12
+
+### New Features
+* Added the SMS block to AI agents — send text messages through NHN Cloud (SMS/LMS chosen automatically) or Twilio. Credentials can be set per site, and recipient count, per-number interval, and a daily limit keep sending under control. The result is returned as JSON
+* Added the Run AI Agent action — threshold (chart, table, IoT, Kafka) and click actions can run an AI agent that is marked "Can run from actions", with variables mapped from fixed values or click values such as `{{value}}`, `{{label}}`, `{{series}}`, and `{{row.column}}`. Exposed variables only are accepted, and the same agent runs at most once every 10 seconds
+* Thresholds on UNION, CSV, and API data are now evaluated on the server, so alerts and actions fire even when nobody has the screen open. API thresholds call the API with the default values of screen, date, and location variables (dates are based on the evaluation time); data that needs hub or variables without defaults is skipped
+* Added a server check interval per threshold (1 minute to 24 hours, default 5 minutes), and the alarm repeat setting is now available for UNION, CSV, and API data too
+* Threshold evaluation now runs in a new background-worker service
+* If server evaluation of a data source fails 10 times in a row, its evaluation is stopped and the site administrator is notified once (credentials in the error text are masked). It restarts automatically when the data settings change, or with the new Restart button in the threshold settings
+* The AI agent log page now updates in real time on the first page, and has a button to check each log and a clickable agent name. Status colors were refined (green for completed, blinking while running) with translated tooltips
+
+### Improvements
+* Redesigned the threshold settings screen — grouped cards for display, judgment, alert, and server check settings, threshold rows as cards (condition summary such as "0 ≤ value < 50", color, action, delete), an add button and empty state, a notice when server check is not possible, and better layout on narrow widths
+* Removed the BETA tag from the AI agent side menu
+* Chart.js click actions now fill `{{series}}` and `{{value}}` from the dataset you actually clicked
+* The AI agent edit toolbar stays on one line, and the "Run AI Agent" action description opens only when you click the ? icon
+* Many screens that had hard-coded Korean or English text, or missing translations (SCLAB Vision/CCTV, mobile bottom tabs and forms, admin post screen, Combine multi-select, and more), are now translated in all 12 languages
+* Site backup and restore now keep the AI agent actions linked to the right agent
+
+### Bug Fixes
+* Fixed the alarm repeat, data check method, and server check interval settings overlapping labels and cutting off selected values on narrow screens
+* Fixed threshold settings being reset when opening the chart, location, or pivot edit popup (threshold names were overwritten by column names and rows were removed)
+* Fixed the AI agent form editor description and options being empty, and AI agent card names not being saved when pasted
+* Fixed the site publication being empty for a logged-in user opened with a bot user agent
+* Fixed server API calls leaving a whole error page in logs when they failed
+
 ## Release v2.0.5, 2026-12-09
 
 ### Bug Fixes
