@@ -9,9 +9,6 @@ tags:
 ### New Features
 * AI agent logs now store the variable values that were filled in while the agent ran
 
-### Bug Fixes
-* Threshold and action AI agent runs again require the agent to be enabled and runnable from actions — a disabled agent is no longer run by an action
-
 ## Release v2.0.6, 2026-12-12
 
 ### New Features
