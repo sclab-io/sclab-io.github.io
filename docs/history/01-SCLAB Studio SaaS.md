@@ -4,6 +4,12 @@ tags:
   - History
 ---
 
+## Release v2.0.8, 2026-12-13
+
+### Improvements
+* Editing a block in the AI agent editor no longer turns the agent off — the agent stays active. When a Date trigger block is added, edited, or deleted, only that block's schedule is re-registered with the new settings; other triggers and the rest of the agent are untouched
+* The agent list of the Run AI Agent action now shows every agent marked "Can run from actions", whether or not it is active, so an action does not seem to disappear when its agent is turned off. Inactive agents are labeled "(inactive)" and still do not run until activated
+
 ## Release v2.0.7, 2026-12-13
 
 ### New Features
