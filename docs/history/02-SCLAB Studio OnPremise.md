@@ -4,6 +4,11 @@ tags:
   - History
 ---
 
+## Release v2.0.9, 2026-12-13
+
+### Bug Fixes
+* Fixed the Twilio and NHN Cloud credentials entered in the AI agent SMS block not being saved and disappearing. Entered values are now kept on screen and saved automatically when changed, and fields not shown on screen keep their saved values
+
 ## Release v2.0.8, 2026-12-13
 
 ### Improvements
