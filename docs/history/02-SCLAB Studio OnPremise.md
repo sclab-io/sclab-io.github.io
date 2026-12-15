@@ -4,6 +4,11 @@ tags:
   - History
 ---
 
+## Release v2.0.10, 2026-12-15
+
+### Bug Fixes
+* Fixed a problem where a site backup could stay stuck at 98% ("saving") and never finish, which also blocked new backups of the same site. Backups now complete reliably, and if saving the file takes too long the backup ends as failed so you can simply start it again.
+
 ## Release v2.0.9, 2026-12-13
 
 ### Bug Fixes
