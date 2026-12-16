@@ -10,7 +10,7 @@
 
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin="anonymous">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="/assets/css/styles.a466aa83.css">
-<script src="/assets/js/runtime~main.7eefecba.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.ee2025d1.js" defer="defer"></script>
 <script src="/assets/js/main.eaa61e5a.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -30,7 +30,13 @@
 <ol>
 <li>Click <strong>Restore</strong>.</li>
 <li>Upload the backup file (.zip). The restore starts right away.</li>
-<li>A <strong>full backup</strong> <strong>overwrites all current data</strong>. A <strong>partial backup</strong> is added next to your existing data.</li>
+<li>A <strong>full backup</strong> <strong>overwrites all current data</strong>. A <strong>partial backup</strong> is added next to your existing data.<!-- -->
+<ul>
+<li>When you restore a partial backup into the <strong>same site</strong>, an item that already exists in the site with the same ID is <strong>overwritten with the backup contents</strong> instead of being copied as &quot;(restored)&quot;. This applies to <strong>data</strong> (including its rows, threshold items, AI data and uploaded documents; permissions are kept) and to <strong>server settings</strong> (IoT servers, Kafka servers, vector DB settings, MCP servers and tool banks). Running IoT/Kafka connections pick up the restored settings like a normal edit, and an IoT/Kafka server keeps its existing history rows.</li>
+<li><strong>Charts, tables, pivots, locations and pages</strong> are not overwritten; they are restored as new copies named &quot;(restored)&quot;.</li>
+<li>Items that no longer exist in the site (for example, deleted ones), or a restore into a different site, are created as new.</li>
+</ul>
+</li>
 <li>After a full restore, reopen the editor.</li>
 </ol>
 <div class="theme-admonition theme-admonition-warning admonition_xJq3 alert alert--warning"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><svg viewBox="0 0 16 16"><path fill-rule="evenodd" d="M8.893 1.5c-.183-.31-.52-.5-.887-.5s-.703.19-.886.5L.138 13.499a.98.98 0 0 0 0 1.001c.193.31.53.501.886.501h13.964c.367 0 .704-.19.877-.5a1.03 1.03 0 0 0 .01-1.002L8.893 1.5zm.133 11.497H6.987v-2.003h2.039v2.003zm0-3.004H6.987V5.987h2.039v4.006z"></path></svg></span>warning</div><div class="admonitionContent_BuS1"><p>A full restore replaces everything on the site. Make a backup of the current state first.</p></div></div>
