@@ -4,6 +4,20 @@ tags:
   - History
 ---
 
+## Release v2.0.11, 2026-12-16
+
+### New Features
+* Added the Data Pivot data type. Build a pivot table from an existing data source in the pivot builder and use the result like any other data in charts, tables, maps, and thresholds. Data Pivot is available in the data list and in the add-data popup, and AI agents and the AI dashboard can read pivot data too
+* Thresholds on Data Pivot data are evaluated on the server by the background-worker service, so alerts and actions fire even when nobody has the screen open
+
+### Improvements
+* Improved the speed of the table popup and the table preview: column widths are fitted in batches, the loader is no longer squashed, and Font Awesome icons load reliably
+
+### Bug Fixes
+* Fixed a problem where saving a backup file could fail and leave a broken file entry behind, which made later backups of the same site fail. If the upload to storage fails, the backup now ends as failed right away and the unusable file entry is removed, so the next backup starts normally
+* Fixed missing pivot data in the AI data list, and missed polling and action updates for map locations
+* Fixed a broken layout in the area of the AI agent run button
+
 ## Release v2.0.10, 2026-12-15
 
 ### Bug Fixes
