@@ -4,6 +4,11 @@ tags:
   - History
 ---
 
+## Release v2.0.12, 2026-12-17
+
+### Improvements
+* Partial restore into the same site now overwrites items that already exist instead of adding "(restored)" copies. When an item with the same ID is still in the site, it is replaced with the backup contents. This applies to data (including its rows, threshold items, AI data and uploaded documents, with permissions kept) and to server settings (IoT servers, Kafka servers, vector DB settings, MCP servers and tool banks). Charts that use restored data keep pointing to the same data, and running IoT and Kafka connections pick up the restored settings like a normal edit. Charts, tables, pivots, locations and pages are still restored as new "(restored)" copies, and items that no longer exist, or a restore into another site, are created as new
+
 ## Release v2.0.11, 2026-12-16
 
 ### New Features
