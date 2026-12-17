@@ -10,7 +10,7 @@
 
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin="anonymous">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="/ko/assets/css/styles.a466aa83.css">
-<script src="/ko/assets/js/runtime~main.cf534c2c.js" defer="defer"></script>
+<script src="/ko/assets/js/runtime~main.e3b82f92.js" defer="defer"></script>
 <script src="/ko/assets/js/main.3d8c7693.js" defer="defer"></script>
 </head>
 <body class="navigation-with-keyboard">
@@ -32,8 +32,8 @@
 <li>백업 파일(.zip)을 업로드하면 바로 복원이 시작됩니다.</li>
 <li><strong>전체 백업</strong> 파일은 <strong>현재 데이터를 모두 덮어씁니다</strong>. <strong>선택 백업</strong> 파일은 <strong>기존 데이터를 유지한 채 추가</strong>됩니다.<!-- -->
 <ul>
-<li><strong>같은 사이트</strong>에 선택 백업을 복원할 때, 사이트에 이미 같은 ID 의 항목이 있으면 &quot;(restored)&quot; 사본을 만들지 않고 <strong>백업 내용으로 덮어씁니다</strong>. 대상은 <strong>데이터</strong>(행·임계치·AI 데이터·업로드 문서 포함, 권한 유지)와 <strong>서버 설정</strong>(IoT 서버, Kafka 서버, 벡터 DB 설정, MCP 서버, 툴뱅크)입니다. 실행 중인 IoT·Kafka 연결은 일반 수정과 같은 방식으로 복원된 설정을 반영하며, IoT·Kafka 서버의 기존 이력 행은 그대로 유지됩니다.</li>
-<li><strong>차트·테이블·피벗·위치·페이지</strong>는 덮어쓰지 않고 &quot;(restored)&quot; 이름의 새 사본으로 복원됩니다.</li>
+<li><strong>같은 사이트</strong>에 선택 백업을 복원할 때, 사이트에 이미 같은 ID 의 항목이 있으면 &quot;(restored)&quot; 사본을 만들지 않고 <strong>백업 내용으로 덮어씁니다</strong>. 대상은 페이지·차트·테이블·피벗·위치·지도·3D 장면·임베드·API 액션·결합 함수·팀·AI 에이전트·데이터(행·임계치·AI 데이터·업로드 문서 포함)·서버 설정(IoT 서버, Kafka 서버, 벡터 DB 설정, MCP 서버, 툴뱅크)이며, 이들에 딸린 항목(예: 페이지의 레이아웃 항목, 지도의 요소)도 함께 교체됩니다.</li>
+<li>백업에 없는 기존 항목은 그대로 두지만, 덮어쓴 항목에 딸린 것 중 백업에 없는 것은 백업 시점과 같아지도록 삭제됩니다. 실행 중인 IoT·Kafka 연결은 일반 수정과 같은 방식으로 복원된 설정을 반영하며, IoT·Kafka 서버의 기존 이력 행은 그대로 유지됩니다.</li>
 <li>사이트에 없는 항목(삭제된 항목 등)이나 다른 사이트로의 복원은 새 항목으로 생성됩니다.</li>
 </ul>
 </li>
