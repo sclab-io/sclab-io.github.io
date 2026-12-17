@@ -4,6 +4,18 @@ tags:
   - History
 ---
 
+## Release v2.0.14, 2026-12-17
+
+### Security Improvements
+* After 10 consecutive failed sign-ins, the account is locked for 5 minutes
+* Added limits on email sending and checks on uploaded files
+* Blocked API calls coming from other sites, and opening embed URLs directly now runs in a restricted mode
+* Code execution (JavaScript and Python) now requires authentication and runs with lower privileges
+* Added security headers and updated libraries
+
+### Update Notice
+* When updating to v2.0.14, also pull the latest docker-images. The node-vm authentication key is created automatically by the install/update scripts, and node-vm-service and ai-service restart once
+
 ## Release v2.0.13, 2026-12-17
 
 ### Improvements
