@@ -4,6 +4,11 @@ tags:
   - History
 ---
 
+## Release v2.0.13, 2026-12-17
+
+### Improvements
+* Partial restore into the same site now overwrites every item that already exists, not only data and server settings. Pages, charts, tables, pivots, locations, maps, 3D scenes, embeds, API actions, combine functions, teams, AI agents and more are replaced with the backup contents instead of being added as "(restored)" copies, together with the items that belong to them (such as a page's layout items). Pages that are restored as new items keep pointing to the same charts, and uploaded files that are already in the site are reused instead of uploaded again. Items that no longer exist, or a restore into another site, are still created as new
+
 ## Release v2.0.12, 2026-12-17
 
 ### Improvements

@@ -24,8 +24,8 @@ At the top right, switch between **Backup** and **Restore**.
 1. Click **Restore**.
 2. Upload the backup file (.zip). The restore starts right away.
 3. A **full backup** **overwrites all current data**. A **partial backup** is added next to your existing data.
-   - When you restore a partial backup into the **same site**, an item that already exists in the site with the same ID is **overwritten with the backup contents** instead of being copied as "(restored)". This applies to **data** (including its rows, threshold items, AI data and uploaded documents; permissions are kept) and to **server settings** (IoT servers, Kafka servers, vector DB settings, MCP servers and tool banks). Running IoT/Kafka connections pick up the restored settings like a normal edit, and an IoT/Kafka server keeps its existing history rows.
-   - **Charts, tables, pivots, locations and pages** are not overwritten; they are restored as new copies named "(restored)".
+   - When you restore a partial backup into the **same site**, an item that already exists in the site with the same ID is **overwritten with the backup contents** instead of being copied as "(restored)". This applies to pages, charts, tables, pivots, locations, maps, 3D scenes, embeds, API actions, combine functions, teams, AI agents, data (including its rows, threshold items, AI data and uploaded documents) and server settings (IoT servers, Kafka servers, vector DB settings, MCP servers and tool banks), together with the items that belong to them (for example the layout items of a page or the elements of a map).
+   - Items that exist in the site but are not in the backup are left as they are, while anything that belongs to an overwritten item and is not in the backup is removed so the item matches the backup. Running IoT/Kafka connections pick up the restored settings like a normal edit, and an IoT/Kafka server keeps its existing history rows.
    - Items that no longer exist in the site (for example, deleted ones), or a restore into a different site, are created as new.
 4. After a full restore, reopen the editor.
 
