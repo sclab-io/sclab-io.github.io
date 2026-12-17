@@ -4,6 +4,19 @@ tags:
   - History
 ---
 
+## Release v2.0.14, 2026-12-17
+
+### Security Improvements
+* After 10 failed sign-in attempts in a row, the account is locked for 5 minutes. The lock lifts by itself, and sign-in attempts from one connection no longer block other users from signing in
+* Added limits to sending email from AI agents: the number of recipients, the email size, and the number of emails per site per hour
+* File upload now checks that you are signed in and that the file type is allowed, and uploaded files are served in a safer way
+* An API token of one site can no longer be used to operate resources of another site
+* Maps, components, and page data of other sites are now shown only to users who have access to them
+* Pages opened directly in the browser address bar through the embed address are now shown in a restricted mode
+* The code execution service now requires authentication and runs with reduced privileges, and secrets are no longer written to logs
+* Added standard security headers to all responses, and the server now rejects addresses of cloud internal services when you register vector DB, Vision, and MCP servers
+* Updated libraries to versions with security fixes
+
 ## Release v2.0.13, 2026-12-17
 
 ### Improvements
