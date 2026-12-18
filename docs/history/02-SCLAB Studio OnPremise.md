@@ -4,6 +4,16 @@ tags:
   - History
 ---
 
+## Release v2.0.15, 2026-12-18
+
+### Bug Fixes
+* Fixed IoT (MQTT) servers not receiving messages of 10KB or larger. Messages up to the 100KB limit are now received and stored
+
+### Improvements
+* Improved IoT (MQTT) and Kafka data processing speed. A single server now handles about 1,000 messages per second, and several servers together handle 5,000 or more per second without loss
+* Changes to thresholds (editing, adding, or turning off) now take effect within 3 seconds
+* Usage statistics for IoT and Kafka data are now updated up to 1 second later than before
+
 ## Release v2.0.14, 2026-12-17
 
 ### Security Improvements
