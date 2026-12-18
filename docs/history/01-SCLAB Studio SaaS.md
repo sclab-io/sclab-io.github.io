@@ -4,6 +4,11 @@ tags:
   - History
 ---
 
+## Release v2.0.16, 2026-12-18
+
+### Improvements
+* Improved IoT (MQTT) broker performance. Message publishing is now processed concurrently across multiple threads, so throughput increases with the number of CPU cores
+
 ## Release v2.0.15, 2026-12-18
 
 ### Bug Fixes
